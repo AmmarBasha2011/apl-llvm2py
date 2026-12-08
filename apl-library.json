@@ -1,0 +1,20 @@
+{
+  "name": "llvm2py",
+  "package": "llvm2py",
+  "version": "1.0.0",
+  "title": "مكتبة llvm2py — مكتبة llvm2py للغة APL للغة APL",
+  "description": "مكتبة llvm2py للغة APL. كلمات عربية للغة APL تلف حزمة llvm2py.",
+  "entry": "llvm2py_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "llvm2py"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "llvm2py"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-llvm2py"
+}
