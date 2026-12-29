@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة llvm2py للغة APL
 
 مكتبة llvm2py للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `llvm2py`.
